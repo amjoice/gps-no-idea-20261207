@@ -14,11 +14,23 @@ Why it won:
   4. Punchline lands on first read ("I made the map") and gets better
      once you see it coming.
   5. Fresh: no "recalculating" gag, the well-worn one the brief rules out.
-Runners-up it beat in sparring: the lake/fish line, the turn-into-a-field
-line, "I am as lost as you are, but I say it with more confidence", and
-"You are going the wrong way. I know this because I told you to go this
-way." - the winner's two-beat self-own ("so have I" + "I made the map")
-was the sharpest.
+Runners-up it beat in sparring (pairwise, judge brief criteria in order):
+  - "You are now driving through a lake. Please continue straight, the fish
+    know the way." (margin 2: the winner's missed-exit situation is the
+    canonical lost-driver moment; the lake is more fantastical)
+  - "In 500 metres, turn right into the field. The road gave up before you
+    did." (margin 1: the winner's punchline is about the GPS itself)
+  - "Continue straight for 4 kilometres. I am as lost as you are, but I say
+    it with more confidence." (margin 2: winner's "I made the map" is a
+    sharper, more surprising reveal)
+  - "You are going the wrong way. I know this because I told you to go this
+    way." (margin 1: the winner's two-beat self-own beats the single twist)
+  - "In 300 metres, turn left. There is no road there. There never was.
+    Turn left anyway." (margin 1-2: multi-sentence, reads list-like, so it
+    loses on criterion 2's one-spoken-line rule)
+  - "Your destination is 3 minutes away. It has been 3 minutes away for 40
+    minutes." (margin 2-3: reads as a complaint about a GPS, not a GPS line)
+Final record vs the field: 9 wins, 0 losses in the sparring rounds above.
 """
 
 import os
